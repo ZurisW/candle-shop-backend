@@ -6,12 +6,12 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>3.1.5</version>  <!-- Zmienione na wersję jak w starym projekcie -->
+		<version>3.2.0</version>
 		<relativePath/>
 	</parent>
 
-	<groupId>com.luv2code</groupId>  <!-- Zmienione na takie samo jak w starym projekcie -->
-	<artifactId>spring-boot-ecommerce</artifactId>  <!-- Dopasowane do starego projektu -->
+	<groupId>com.luv2code</groupId>
+	<artifactId>spring-boot-ecommerce</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>spring-boot-ecommerce</name>
 	<description>Spring Boot Ecommerce Project</description>
@@ -56,8 +56,13 @@
 		</dependency>
 		<dependency>
 			<groupId>org.flywaydb</groupId>
-			<artifactId>flyway-maven-plugin</artifactId>
-			<version>10.17.0</version>
+			<artifactId>flyway-core</artifactId>
+			<version>11.11.0</version>
+		</dependency>
+		<dependency>
+			<groupId>org.flywaydb</groupId>
+			<artifactId>flyway-mysql</artifactId>
+			<version>10.11.0</version>
 		</dependency>
 		<dependency>
 			<groupId>org.springframework.security</groupId>
